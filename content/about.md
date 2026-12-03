@@ -14,7 +14,7 @@ Most breeding calculators only use the breeding power formula, so they get uniqu
 
 ## Where our data comes from
 
-Pal names, Paldeck numbers, elements, rarity, work suitability, breeding power and unique combos come from data extracted from the Palworld game files and published by open-source community projects:
+Pal names, Paldeck numbers, elements, rarity, work suitability, breeding power, unique combos and passive skills come from data extracted from the Palworld game files and published by open-source community projects:
 
 - [palworld-atlas-data](https://github.com/Awy64/palworld-atlas-data) (MIT license)
 - [palworld-knowledge](https://github.com/GGarnize/palworld-knowledge) (MIT license)

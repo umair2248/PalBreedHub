@@ -7,7 +7,7 @@ import PalAvatar from "@/components/PalAvatar";
 import RarityBadge from "@/components/RarityBadge";
 import ReverseCalculator from "@/components/ReverseCalculator";
 import UniqueComboList from "@/components/UniqueComboList";
-import { SITE_NAME, SITE_URL } from "@/components/site-links";
+import { LOGO_URL, OG_IMAGE, SITE_NAME, SITE_URL, socialLinks } from "@/components/site-links";
 import { canBreed, getChild, getPal, getParents, getUniqueCombos, pals, type Pal } from "@/lib/breeding";
 import { faqJsonLd, loadPageContent } from "@/lib/content";
 import { LOCALE_INFO, fmt, getDictionary, localePath, type Dictionary, type Locale } from "@/lib/i18n";
@@ -20,7 +20,15 @@ export function homeMetadata(locale: Locale): Metadata {
     title: { absolute: t.meta.homeTitle },
     description: t.meta.homeDescription,
     alternates: pageAlternates("/", locale),
-    openGraph: { title: t.meta.homeTitle, description: t.meta.homeDescription, locale: LOCALE_INFO[locale].intl.replace("-", "_") },
+    // Nested openGraph replaces the layout one, so repeat siteName, type and image
+    openGraph: {
+      title: t.meta.homeTitle,
+      description: t.meta.homeDescription,
+      locale: LOCALE_INFO[locale].intl.replace("-", "_"),
+      siteName: SITE_NAME,
+      type: "website",
+      images: [OG_IMAGE],
+    },
   };
 }
 
@@ -151,8 +159,9 @@ function homeJsonLd(locale: Locale, t: Dictionary): string {
         ...organization,
         name: SITE_NAME,
         url: `${SITE_URL}/`,
-        logo: `${SITE_URL}/icon.png`,
+        logo: `${SITE_URL}${LOGO_URL}`,
         email: "contact@palbreedhub.com",
+        sameAs: socialLinks.map((s) => s.href),
       },
       {
         "@type": "WebSite",

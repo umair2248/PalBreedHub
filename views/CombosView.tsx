@@ -41,7 +41,7 @@ function ComboPal({ pal, gender, href, t }: { pal: Pal; gender: Gender | null; h
   );
 }
 
-function ComboCard({ entry, locale, t }: { entry: ComboEntry; locale: Locale; t: Dictionary }) {
+export function ComboCard({ entry, locale, t }: { entry: ComboEntry; locale: Locale; t: Dictionary }) {
   const palHref = (pal: Pal) => localePath(locale, `/pals/${pal.slug}/`);
   const { child, work } = entry;
   return (

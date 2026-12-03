@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { Suspense, lazy, useState } from "react";
 import { canBreed, getChildOutcomes, getPal, isUniqueCombo, pals, type Gender, type Pal } from "../lib/breeding";
 import { fmt } from "../lib/i18n/config";
 import { paldeckCode } from "../lib/labels";
@@ -11,6 +11,9 @@ import { useI18n } from "./I18nProvider";
 import PalAvatar from "./PalAvatar";
 import PalSelect from "./PalSelect";
 import RarityBadge from "./RarityBadge";
+
+// Loaded on first open, so the passive data isn't in the main calculator bundle
+const PassiveInheritance = lazy(() => import("./PassiveInheritance"));
 
 const options = pals.filter(canBreed).sort((a, b) => a.name.localeCompare(b.name));
 
@@ -134,6 +137,9 @@ export default function BreedingCalculator() {
   const { t } = useI18n();
   const [parentA, setParentA] = useState<Pal | null>(null);
   const [parentB, setParentB] = useState<Pal | null>(null);
+  const [passivesOpen, setPassivesOpen] = useState(false);
+  // Stays mounted after the first open, so closing the section keeps the picked passives
+  const [passivesLoaded, setPassivesLoaded] = useState(false);
 
   const outcomes = parentA && parentB ? getChildOutcomes(parentA, parentB) : [];
   const genderDependent = outcomes.some((o) => o.parentAGender !== null);
@@ -239,6 +245,34 @@ export default function BreedingCalculator() {
         >
           <span aria-hidden="true">↺</span> {t.calc.reset}
         </button>
+      </div>
+
+      <div className="rounded-2xl border border-line bg-surface-2/50">
+        <button
+          type="button"
+          onClick={() => {
+            setPassivesOpen((v) => !v);
+            setPassivesLoaded(true);
+          }}
+          aria-expanded={passivesOpen}
+          aria-controls="calc-passives"
+          className="flex w-full items-center justify-between gap-3 rounded-2xl px-4 py-3 text-left transition hover:bg-surface-hover"
+        >
+          <span className="flex flex-col">
+            <span className="font-semibold">{t.inherit.toggle}</span>
+            <span className="text-xs text-muted">{t.inherit.toggleHint}</span>
+          </span>
+          <span aria-hidden="true" className={`text-muted transition ${passivesOpen ? "rotate-180" : ""}`}>
+            ▾
+          </span>
+        </button>
+        {passivesLoaded && (
+          <div id="calc-passives" hidden={!passivesOpen} className="border-t border-line p-4">
+            <Suspense fallback={<p className="text-sm text-muted">{t.inherit.loading}</p>}>
+              <PassiveInheritance />
+            </Suspense>
+          </div>
+        )}
       </div>
     </div>
   );

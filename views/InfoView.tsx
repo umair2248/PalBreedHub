@@ -25,7 +25,18 @@ export const INFO_PATHS: Record<InfoPage, string> = {
 
 export function infoMetadata(page: InfoPage, locale: Locale): Metadata {
   const { title, description } = getDictionary(locale).pages[page];
-  return { title, description, alternates: pageAlternates(INFO_PATHS[page], locale) };
+  return {
+    title,
+    description,
+    alternates: pageAlternates(INFO_PATHS[page], locale),
+    // Keep "Coming soon" placeholders out of search (and out of AdSense's view of the site)
+    ...(hasInfoContent(page) ? {} : { robots: { index: false, follow: true } }),
+  };
+}
+
+/** Whether content/{path}.md exists for this page, i.e. it isn't a "Coming soon" placeholder */
+export function hasInfoContent(page: InfoPage): boolean {
+  return hasPageContent(INFO_PATHS[page].replace(/\//g, ""));
 }
 
 /**

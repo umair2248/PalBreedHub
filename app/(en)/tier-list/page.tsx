@@ -1,7 +1,7 @@
-import InfoView, { infoMetadata } from "@/views/InfoView";
+import TierListView, { tierListMetadata } from "@/views/TierListView";
 
-export const metadata = infoMetadata("tierList", "en");
+export const metadata = tierListMetadata("en");
 
 export default function Page() {
-  return <InfoView page="tierList" locale="en" />;
+  return <TierListView locale="en" />;
 }

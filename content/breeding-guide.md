@@ -87,7 +87,7 @@ Open any Pal's page to see which group it's in. If the page says it can only be 
 
 ## Passing down passive skills
 
-Passive skills are the hidden power of breeding. When an egg is made, the child can inherit passive skills from **both parents**, up to the usual limit of four. Which ones it gets is random, and there is a small chance of a brand new random passive too.
+Passive skills are the hidden power of breeding. When an egg is made, the child can inherit passive skills from **both parents**, up to the usual limit of four. Which ones it gets is random, and there is a small chance of a brand new random passive too. See every skill, its exact effect and tier in the [Passive Skills list](/passive-skills/).
 
 To get the skills you want:
 

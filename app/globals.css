@@ -31,6 +31,14 @@
   --el-ground: #a16207;
   --el-dark: #7c3aed;
   --el-dragon: #c026d3;
+
+  /* Passive skill tiers */
+  --tier-legendary: #be123c;
+  --tier-diamond: #7c3aed;
+  --tier-gold: #a16207;
+  --tier-silver: #475569;
+  --tier-bronze: #9a3412;
+  --tier-negative: #b91c1c;
 }
 
 /* Dark theme, follows the device setting */
@@ -64,6 +72,13 @@
     --el-ground: #d6a35c;
     --el-dark: #a78bfa;
     --el-dragon: #e879f9;
+
+    --tier-legendary: #fb7185;
+    --tier-diamond: #a78bfa;
+    --tier-gold: #fbbf24;
+    --tier-silver: #cbd5e1;
+    --tier-bronze: #fdba74;
+    --tier-negative: #f87171;
   }
 }
 

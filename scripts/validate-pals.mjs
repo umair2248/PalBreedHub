@@ -82,6 +82,28 @@ for (const [list, ids] of Object.entries({ selfBreedOnly, notBreedable })) {
   for (const id of ids) if (!seen.id.has(id)) errors.push(`unique-combos ${list}: "${id}" is not in pals.json`);
 }
 
+const { passives } = JSON.parse(await readFile(new URL("../data/passives.json", import.meta.url), "utf8"));
+const TIER_RANKS = { legendary: [5], diamond: [4], gold: [3], silver: [2], bronze: [1], negative: [-1, -2, -3] };
+const CATEGORIES = new Set(["combat", "work", "movement", "utility"]);
+const OBTAIN = new Set(["randomRoll", "rareRoll", "luckyPal", "mutatedPal", "worldTreePal", "natural"]);
+const seenPassive = { id: new Set(), slug: new Set(), name: new Set() };
+const palSlugs = new Set(pals.map((p) => p.slug));
+for (const [i, p] of passives.entries()) {
+  const fail = (msg) => errors.push(`passives "${p.name ?? i}": ${msg}`);
+  for (const field of ["id", "slug", "name"]) {
+    if (!p[field]) fail(`missing ${field}`);
+    else if (seenPassive[field].has(p[field])) fail(`duplicate ${field} "${p[field]}"`);
+    else seenPassive[field].add(p[field]);
+  }
+  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug ?? "")) fail(`invalid slug "${p.slug}"`);
+  if (!TIER_RANKS[p.tier]?.includes(p.rank)) fail(`tier "${p.tier}" does not match rank ${p.rank}`);
+  if (!CATEGORIES.has(p.category)) fail(`invalid category "${p.category}"`);
+  if (!p.effect || !p.effects?.length) fail("no effects");
+  if (!p.obtain?.length || p.obtain.some((o) => !OBTAIN.has(o))) fail(`invalid obtain ${JSON.stringify(p.obtain)}`);
+  if (p.obtain?.includes("natural") !== p.naturalPals?.length > 0) fail("natural flag and naturalPals disagree");
+  for (const pal of p.naturalPals ?? []) if (!palSlugs.has(pal.slug)) fail(`natural Pal "${pal.slug}" is not in pals.json`);
+}
+
 if (errors.length > 0) {
   console.error(`✗ data has ${errors.length} problem(s):`);
   for (const e of errors) console.error(`  - ${e}`);
@@ -90,4 +112,5 @@ if (errors.length > 0) {
 
 console.log(`✓ data/pals.json is valid: ${pals.length} Pals, no duplicate slugs, every Pal has breedingPower.`);
 console.log(`✓ data/unique-combos.json is valid: ${combos.length} combos, ${selfBreedOnly.length} self-breed-only Pals, all IDs exist.`);
+console.log(`✓ data/passives.json is valid: ${passives.length} passives, no duplicate ids, slugs or names.`);
 for (const [code, names] of sharedCodes) console.log(`  note: Paldeck #${code} is shared by ${names.join(", ")}`);

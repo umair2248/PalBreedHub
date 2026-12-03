@@ -4,7 +4,25 @@ import { fmt, getDictionary, localePath, type Locale } from "../lib/i18n";
 import { popularPals } from "../lib/popular";
 import ArrowIcon from "./ArrowIcon";
 import { Logo } from "./SiteHeader";
-import { SITE_NAME, footerLinks, mainLinks } from "./site-links";
+import { SITE_NAME, footerLinks, mainLinks, socialLinks } from "./site-links";
+
+function SocialIcon({ network }: { network: (typeof socialLinks)[number]["network"] }) {
+  switch (network) {
+    case "reddit":
+      return (
+        <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true">
+          <circle cx="12" cy="13.5" r="7" />
+          <circle cx="17.5" cy="4.5" r="1.6" />
+          <path d="M12 6.5l1.2-4 4.3 1.2" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+          <circle cx="4.6" cy="10.6" r="2" />
+          <circle cx="19.4" cy="10.6" r="2" />
+          <circle cx="9.3" cy="13" r="1.2" className="fill-surface" />
+          <circle cx="14.7" cy="13" r="1.2" className="fill-surface" />
+          <path d="M9 16.3c1.7 1.2 4.3 1.2 6 0" fill="none" strokeWidth="1.2" strokeLinecap="round" className="stroke-surface" />
+        </svg>
+      );
+  }
+}
 
 function Column({ title, links }: { title: string; links: { href: string; label: string }[] }) {
   return (
@@ -90,6 +108,22 @@ export default function SiteFooter({ locale }: { locale: Locale }) {
               <span className="h-2 w-2 animate-pulse rounded-full bg-green-500" aria-hidden="true" />
               {fmt(t.footer.dataBuild, { build: palsData.meta.steamBuildId })}
             </span>
+            <div className="flex items-center gap-2">
+              <span className="text-xs font-semibold">{t.footer.follow}</span>
+              {socialLinks.map((s) => (
+                <a
+                  key={s.network}
+                  href={s.href}
+                  target="_blank"
+                  rel="me noopener"
+                  aria-label={`${SITE_NAME} on ${s.name}`}
+                  title={`${SITE_NAME} on ${s.name}`}
+                  className="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-background/60 transition hover:border-accent hover:text-accent"
+                >
+                  <SocialIcon network={s.network} />
+                </a>
+              ))}
+            </div>
           </div>
           <Column title={t.footer.tools} links={toolLinks} />
           <Column title={t.footer.popularGuides} links={guideLinks} />

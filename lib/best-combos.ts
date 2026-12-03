@@ -120,6 +120,18 @@ function uniqueEntries(skip: Set<string>): ComboEntry[] {
     .slice(0, UNIQUE_COUNT);
 }
 
+/** The breedable Pals with the highest level in one job, best first (the more common Pal wins ties). */
+export function getBestWorkers(job: string, count: number): ComboEntry[] {
+  const level = (p: Pal) => (p.workSuitability as Record<string, number>)[job] ?? 0;
+  const entries: ComboEntry[] = [];
+  for (const child of pals.filter((p) => level(p) > 0).sort((a, b) => level(b) - level(a) || a.rarity - b.rarity)) {
+    const pairs = easiestPairs(child);
+    if (pairs.length > 0) entries.push({ child, pairs, work: { key: job, level: level(child) } });
+    if (entries.length === count) break;
+  }
+  return entries;
+}
+
 let cached: ComboSections | undefined;
 
 export function getBestCombos(): ComboSections {

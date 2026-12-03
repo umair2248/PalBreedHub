@@ -2,16 +2,17 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/components/site-links";
 import { pals } from "@/lib/breeding";
 import { LOCALES, LOCALE_INFO, localePath } from "@/lib/i18n";
-import { INFO_PATHS } from "@/views/InfoView";
+import { PASSIVE_GUIDES, passiveGuidePath } from "@/lib/passive-guides";
+import { INFO_PATHS, hasInfoContent, type InfoPage } from "@/views/InfoView";
 
 export const dynamic = "force-static";
 
 /** Every page in every language, each listing its translations as hreflang alternates. */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ["/", "/pals/", ...pals.map((p) => `/pals/${p.slug}/`), ...Object.values(INFO_PATHS)];
+  const paths = ["/", "/pals/", ...pals.map((p) => `/pals/${p.slug}/`), ...infoPaths()];
   const lastModified = new Date();
 
-  return paths.flatMap((path) => {
+  const translated = paths.flatMap((path) => {
     const languages = Object.fromEntries(LOCALES.map((l) => [LOCALE_INFO[l].hreflang, `${SITE_URL}${localePath(l, path)}`]));
     return LOCALES.map((locale) => ({
       url: `${SITE_URL}${localePath(locale, path)}`,
@@ -21,4 +22,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages },
     }));
   });
+
+  // English-only guides
+  const guides = Object.values(PASSIVE_GUIDES).map((guide) => ({
+    url: `${SITE_URL}${passiveGuidePath(guide)}`,
+    lastModified: new Date(guide.modified),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...translated, ...guides];
+}
+
+/** Info pages with real content; "Coming soon" placeholders are left out */
+function infoPaths(): string[] {
+  return (Object.keys(INFO_PATHS) as InfoPage[]).filter(hasInfoContent).map((page) => INFO_PATHS[page]);
 }

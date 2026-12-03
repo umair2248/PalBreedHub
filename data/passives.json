@@ -1,0 +1,2791 @@
+{
+  "meta": {
+    "game": "Palworld",
+    "steamBuildId": "25247047",
+    "extractedAt": "2026-09-25T21:41:56.9129535Z",
+    "generatedAt": "2026-11-24T08:03:50.245Z",
+    "count": 114,
+    "sources": [
+      {
+        "name": "palworld-knowledge",
+        "url": "https://github.com/GGarnize/palworld-knowledge",
+        "license": "MIT, Copyright (c) 2026 GGarnize"
+      }
+    ],
+    "notice": "Palworld and all passive skill names are the property of Pocketpair, Inc."
+  },
+  "passives": [
+    {
+      "id": "WorldTree_CraftSpeed",
+      "slug": "demons-hand",
+      "name": "Demon’s Hand",
+      "rank": 5,
+      "tier": "legendary",
+      "category": "work",
+      "effect": "Work speed +90%, SAN drain +15%, World Tree resources don't vanish when approached",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": 90,
+          "target": "pal"
+        },
+        {
+          "type": "Sanity_Decrease",
+          "value": 15,
+          "target": "pal"
+        },
+        {
+          "type": "WorldTreeDecayImmunity",
+          "value": 0,
+          "target": "palAndPlayer"
+        }
+      ],
+      "obtain": [
+        "worldTreePal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "WorldTree_MoveSpeed",
+      "slug": "dimensional-leap",
+      "name": "Dimensional Leap",
+      "rank": 5,
+      "tier": "legendary",
+      "category": "movement",
+      "effect": "Movement speed +50%, Hunger drain +15%, World Tree resources don't vanish when approached",
+      "effects": [
+        {
+          "type": "MoveSpeed",
+          "value": 50,
+          "target": "pal"
+        },
+        {
+          "type": "FullStomatch_Decrease",
+          "value": 15,
+          "target": "pal"
+        },
+        {
+          "type": "WorldTreeDecayImmunity",
+          "value": 0,
+          "target": "palAndPlayer"
+        }
+      ],
+      "obtain": [
+        "worldTreePal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "WorldTree_ATK_DEF",
+      "slug": "god-of-destruction",
+      "name": "God of Destruction",
+      "rank": 5,
+      "tier": "legendary",
+      "category": "combat",
+      "effect": "Attack +40%, Defense +20%, Max HP −50%, World Tree resources don't vanish when approached",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 40,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": 20,
+          "target": "pal"
+        },
+        {
+          "type": "MaxHP",
+          "value": -50,
+          "target": "pal"
+        },
+        {
+          "type": "WorldTreeDecayImmunity",
+          "value": 0,
+          "target": "palAndPlayer"
+        }
+      ],
+      "obtain": [
+        "worldTreePal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "WorldTree_Sanity",
+      "slug": "hermit-sage",
+      "name": "Hermit Sage",
+      "rank": 5,
+      "tier": "legendary",
+      "category": "work",
+      "effect": "SAN drain −50%, Work speed −20%, World Tree resources don't vanish when approached",
+      "effects": [
+        {
+          "type": "Sanity_Decrease",
+          "value": -50,
+          "target": "pal"
+        },
+        {
+          "type": "CraftSpeed",
+          "value": -20,
+          "target": "pal"
+        },
+        {
+          "type": "WorldTreeDecayImmunity",
+          "value": 0,
+          "target": "palAndPlayer"
+        }
+      ],
+      "obtain": [
+        "worldTreePal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "WorldTree_DEF",
+      "slug": "sanctified-meat-shield",
+      "name": "Sanctified Meat Shield",
+      "rank": 5,
+      "tier": "legendary",
+      "category": "combat",
+      "effect": "Defense +50%, Attack −30%, World Tree resources don't vanish when approached",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": 50,
+          "target": "pal"
+        },
+        {
+          "type": "ShotAttack",
+          "value": -30,
+          "target": "pal"
+        },
+        {
+          "type": "WorldTreeDecayImmunity",
+          "value": 0,
+          "target": "palAndPlayer"
+        }
+      ],
+      "obtain": [
+        "worldTreePal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "WorldTree_ATK",
+      "slug": "twin-edged-holy-blade",
+      "name": "Twin-Edged Holy Blade",
+      "rank": 5,
+      "tier": "legendary",
+      "category": "combat",
+      "effect": "Attack +50%, Defense −30%, World Tree resources don't vanish when approached",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 50,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": -30,
+          "target": "pal"
+        },
+        {
+          "type": "WorldTreeDecayImmunity",
+          "value": 0,
+          "target": "palAndPlayer"
+        }
+      ],
+      "obtain": [
+        "worldTreePal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "WorldTree_FullStomach",
+      "slug": "world-trees-bounty",
+      "name": "World Tree's Bounty",
+      "rank": 5,
+      "tier": "legendary",
+      "category": "work",
+      "effect": "Hunger drain −50%, Max HP −20%, World Tree resources don't vanish when approached",
+      "effects": [
+        {
+          "type": "FullStomatch_Decrease",
+          "value": -50,
+          "target": "pal"
+        },
+        {
+          "type": "MaxHP",
+          "value": -20,
+          "target": "pal"
+        },
+        {
+          "type": "WorldTreeDecayImmunity",
+          "value": 0,
+          "target": "palAndPlayer"
+        }
+      ],
+      "obtain": [
+        "worldTreePal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "MutationPal_Babysitter",
+      "slug": "babysitter",
+      "name": "Babysitter",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "work",
+      "effect": "Egg incubation speed at base +30%, Egg production speed at base +30%",
+      "effects": [
+        {
+          "type": "PalEggHatchingSpeed",
+          "value": 30,
+          "target": "base"
+        },
+        {
+          "type": "BreedSpeed_InBaseCamp",
+          "value": 30,
+          "target": "base"
+        }
+      ],
+      "obtain": [
+        "mutatedPal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_ALLAttack_up3",
+      "slug": "demon-god",
+      "name": "Demon God",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Attack +30%, Defense +5%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": 5,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Deffence_up3",
+      "slug": "diamond-body",
+      "name": "Diamond Body",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Defense +30%, Immune to flinch, Immune to knockback",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "LeanBackInvalid_ForPassiveSkill",
+          "value": 0,
+          "target": "pal"
+        },
+        {
+          "type": "KnockbackInvalid_ForPassiveSkill",
+          "value": 0,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Stamina_Up_3",
+      "slug": "eternal-engine",
+      "name": "Eternal Engine",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "movement",
+      "effect": "Max stamina (mounts only) +75%",
+      "effects": [
+        {
+          "type": "PalSP_Increase",
+          "value": 75,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "EternalFlame",
+      "slug": "eternal-flame",
+      "name": "Eternal Flame",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Fire damage dealt +30%, Electric damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Fire",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "ElementBoost_Electricity",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "blazamut-ryu",
+          "name": "Blazamut Ryu"
+        }
+      ]
+    },
+    {
+      "id": "PAL_Sanity_Down_3",
+      "slug": "heart-of-the-immovable-king",
+      "name": "Heart of the Immovable King",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "work",
+      "effect": "SAN drain −20%",
+      "effects": [
+        {
+          "type": "Sanity_Decrease",
+          "value": -20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "MutationPal_ExplosionResist",
+      "slug": "heavily-armored",
+      "name": "Heavily Armored",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Immune to explosion damage",
+      "effects": [
+        {
+          "type": "ExplosionResist",
+          "value": 100,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "mutatedPal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "MutationPal_Mutant",
+      "slug": "idiosyncratic",
+      "name": "Idiosyncratic",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "HP regeneration (Pal and player) +50%, Immune to burn, Immune to poison, Defense +25%",
+      "effects": [
+        {
+          "type": "AutoHPRegeneRate",
+          "value": 50,
+          "target": "palAndPlayer"
+        },
+        {
+          "type": "ResistAdditionalEffect_Burn",
+          "value": 100,
+          "target": "pal"
+        },
+        {
+          "type": "ResistAdditionalEffect_Poison",
+          "value": 100,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": 25,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "mutatedPal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "MutationPal_Immortal",
+      "slug": "immortality",
+      "name": "Immortality",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Life steal (of damage dealt) +5%, HP regeneration +100%, Attack +15%",
+      "effects": [
+        {
+          "type": "LifeSteal",
+          "value": 5,
+          "target": "pal"
+        },
+        {
+          "type": "AutoHPRegeneRate",
+          "value": 100,
+          "target": "pal"
+        },
+        {
+          "type": "ShotAttack",
+          "value": 15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "mutatedPal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Invader",
+      "slug": "invader",
+      "name": "Invader",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Dark damage dealt +30%, Dragon damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Dark",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "ElementBoost_Dragon",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "xenolord",
+          "name": "Xenolord"
+        }
+      ]
+    },
+    {
+      "id": "SwimSpeed_up_3",
+      "slug": "king-of-the-waves",
+      "name": "King of the Waves",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "movement",
+      "effect": "Swim speed +50%",
+      "effects": [
+        {
+          "type": "SwimSpeed",
+          "value": 50,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "SelfDeathAddItemDrop_up_3",
+      "slug": "lavish-hospitality",
+      "name": "Lavish Hospitality",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "utility",
+      "effect": "Item drops from this Pal +100%",
+      "effects": [
+        {
+          "type": "SelfDeathAddItemDrop",
+          "value": 100,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Legend",
+      "slug": "legend",
+      "name": "Legend",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Attack +20%, Defense +20%, Movement speed +20%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 20,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": 20,
+          "target": "pal"
+        },
+        {
+          "type": "MoveSpeed",
+          "value": 20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "frostallion",
+          "name": "Frostallion"
+        },
+        {
+          "slug": "frostallion-noct",
+          "name": "Frostallion Noct"
+        },
+        {
+          "slug": "jetragon",
+          "name": "Jetragon"
+        },
+        {
+          "slug": "necromus",
+          "name": "Necromus"
+        },
+        {
+          "slug": "neptilius",
+          "name": "Neptilius"
+        },
+        {
+          "slug": "paladius",
+          "name": "Paladius"
+        }
+      ]
+    },
+    {
+      "id": "RideJumpCount_Increase1",
+      "slug": "lightfooted",
+      "name": "Lightfooted",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "movement",
+      "effect": "Mounted jumps +1",
+      "effects": [
+        {
+          "type": "RideJumpCount_Increase",
+          "value": 1,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Rare",
+      "slug": "lucky",
+      "name": "Lucky",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Attack +15%, Defense +15%, Work speed +20%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 15,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": 15,
+          "target": "pal"
+        },
+        {
+          "type": "CraftSpeed",
+          "value": 20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "luckyPal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Nushi",
+      "slug": "lunker",
+      "name": "Lunker",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Water damage dealt +20%, Ice damage dealt +20%, Defense +20%",
+      "effects": [
+        {
+          "type": "ElementBoost_Water",
+          "value": 20,
+          "target": "pal"
+        },
+        {
+          "type": "ElementBoost_Ice",
+          "value": 20,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": 20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "neptilius",
+          "name": "Neptilius"
+        }
+      ]
+    },
+    {
+      "id": "PAL_FullStomach_Down_3",
+      "slug": "mastery-of-fasting",
+      "name": "Mastery of Fasting",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "work",
+      "effect": "Hunger drain −20%",
+      "effects": [
+        {
+          "type": "FullStomatch_Decrease",
+          "value": -20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "WorkSuitabilityAddRank_MonsterFarm_2",
+      "slug": "ranch-master",
+      "name": "Ranch Master",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "work",
+      "effect": "Farming work level +2",
+      "effects": [
+        {
+          "type": "WorkSuitabilityAddRank_MonsterFarm",
+          "value": 2,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "CraftSpeed_up3",
+      "slug": "remarkable-craftsmanship",
+      "name": "Remarkable Craftsmanship",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "work",
+      "effect": "Work speed +75%",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": 75,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Salvation",
+      "slug": "savior",
+      "name": "Savior",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Neutral damage dealt +30%, Grass damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Normal",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "ElementBoost_Leaf",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "hartalis",
+          "name": "Hartalis"
+        }
+      ]
+    },
+    {
+      "id": "Witch",
+      "slug": "siren-of-the-void",
+      "name": "Siren of the Void",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Dark damage dealt +30%, Ice damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Dark",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "ElementBoost_Ice",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "bellanoir-libero",
+          "name": "Bellanoir Libero"
+        }
+      ]
+    },
+    {
+      "id": "RideJumpCount_Increase2",
+      "slug": "sky-strider",
+      "name": "Sky Strider",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "movement",
+      "effect": "Mounted jumps +2",
+      "effects": [
+        {
+          "type": "RideJumpCount_Increase",
+          "value": 2,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "mutatedPal"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "MoveSpeed_up_3",
+      "slug": "swift",
+      "name": "Swift",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "movement",
+      "effect": "Movement speed +30%",
+      "effects": [
+        {
+          "type": "MoveSpeed",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Vampire",
+      "slug": "vampiric",
+      "name": "Vampiric",
+      "rank": 4,
+      "tier": "diamond",
+      "category": "combat",
+      "effect": "Doesn't sleep, works through the night, Life steal (of damage dealt) +5%",
+      "effects": [
+        {
+          "type": "Nocturnal",
+          "value": 0,
+          "target": "pal"
+        },
+        {
+          "type": "LifeSteal",
+          "value": 5,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "rareRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "SwimSpeed_up_2",
+      "slug": "ace-swimmer",
+      "name": "Ace Swimmer",
+      "rank": 3,
+      "tier": "gold",
+      "category": "movement",
+      "effect": "Swim speed +40%",
+      "effects": [
+        {
+          "type": "SwimSpeed",
+          "value": 40,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "CraftSpeed_up2",
+      "slug": "artisan",
+      "name": "Artisan",
+      "rank": 3,
+      "tier": "gold",
+      "category": "work",
+      "effect": "Work speed +50%",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": 50,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Deffence_up2",
+      "slug": "burly-body",
+      "name": "Burly Body",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Defense +20%, Immune to flinch",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": 20,
+          "target": "pal"
+        },
+        {
+          "type": "LeanBackInvalid_ForPassiveSkill",
+          "value": 0,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Normal_2_PAL",
+      "slug": "celestial-emperor",
+      "name": "Celestial Emperor",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Neutral damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Normal",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "paladius",
+          "name": "Paladius"
+        }
+      ]
+    },
+    {
+      "id": "PAL_FullStomach_Down_2",
+      "slug": "diet-lover",
+      "name": "Diet Lover",
+      "rank": 3,
+      "tier": "gold",
+      "category": "work",
+      "effect": "Hunger drain −15%",
+      "effects": [
+        {
+          "type": "FullStomatch_Decrease",
+          "value": -15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Dragon_2_PAL",
+      "slug": "divine-dragon",
+      "name": "Divine Dragon",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Dragon damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Dragon",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "jetragon",
+          "name": "Jetragon"
+        }
+      ]
+    },
+    {
+      "id": "ElementBoost_Earth_2_PAL",
+      "slug": "earth-emperor",
+      "name": "Earth Emperor",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Ground damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Earth",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "anubis",
+          "name": "Anubis"
+        }
+      ]
+    },
+    {
+      "id": "WorkSuitabilityAddRank_MonsterFarm_1",
+      "slug": "farmhand",
+      "name": "Farmhand",
+      "rank": 3,
+      "tier": "gold",
+      "category": "work",
+      "effect": "Farming work level +1",
+      "effects": [
+        {
+          "type": "WorkSuitabilityAddRank_MonsterFarm",
+          "value": 1,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_ALLAttack_up2",
+      "slug": "ferocious",
+      "name": "Ferocious",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Attack +20%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Fire_2_PAL",
+      "slug": "flame-emperor",
+      "name": "Flame Emperor",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Fire damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Fire",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "blazamut",
+          "name": "Blazamut"
+        }
+      ]
+    },
+    {
+      "id": "AutoHPRegeneRate_Passive",
+      "slug": "healing-coach",
+      "name": "Healing Coach",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Player HP regeneration +5%",
+      "effects": [
+        {
+          "type": "AutoHPRegeneRate",
+          "value": 5,
+          "target": "player"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Ice_2_PAL",
+      "slug": "ice-emperor",
+      "name": "Ice Emperor",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Ice damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Ice",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "frostallion",
+          "name": "Frostallion"
+        }
+      ]
+    },
+    {
+      "id": "Stamina_Up_1",
+      "slug": "infinite-stamina",
+      "name": "Infinite Stamina",
+      "rank": 3,
+      "tier": "gold",
+      "category": "movement",
+      "effect": "Max stamina (mounts only) +50%",
+      "effects": [
+        {
+          "type": "PalSP_Increase",
+          "value": 50,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "TrainerLogging_up1",
+      "slug": "logging-foreman",
+      "name": "Logging Foreman",
+      "rank": 3,
+      "tier": "gold",
+      "category": "work",
+      "effect": "Player logging efficiency +25%",
+      "effects": [
+        {
+          "type": "Logging",
+          "value": 25,
+          "target": "player"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Thunder_2_PAL",
+      "slug": "lord-of-lightning",
+      "name": "Lord of Lightning",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Electric damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Electricity",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "orserk",
+          "name": "Orserk"
+        }
+      ]
+    },
+    {
+      "id": "ElementBoost_Aqua_2_PAL",
+      "slug": "lord-of-the-sea",
+      "name": "Lord of the Sea",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Water damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Water",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "jormuntide",
+          "name": "Jormuntide"
+        }
+      ]
+    },
+    {
+      "id": "ElementBoost_Dark_2_PAL",
+      "slug": "lord-of-the-underworld",
+      "name": "Lord of the Underworld",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Dark damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Dark",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "frostallion-noct",
+          "name": "Frostallion Noct"
+        },
+        {
+          "slug": "necromus",
+          "name": "Necromus"
+        }
+      ]
+    },
+    {
+      "id": "TrainerMining_up1",
+      "slug": "mine-foreman",
+      "name": "Mine Foreman",
+      "rank": 3,
+      "tier": "gold",
+      "category": "work",
+      "effect": "Player mining efficiency +25%",
+      "effects": [
+        {
+          "type": "Mining",
+          "value": 25,
+          "target": "player"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "TrainerWorkSpeed_UP_1",
+      "slug": "motivational-leader",
+      "name": "Motivational Leader",
+      "rank": 3,
+      "tier": "gold",
+      "category": "work",
+      "effect": "Player work speed +25%",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": 25,
+          "target": "player"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "SalePrice_Up_1",
+      "slug": "noble",
+      "name": "Noble",
+      "rank": 3,
+      "tier": "gold",
+      "category": "utility",
+      "effect": "Item sell price +5%, Item buy price −5%",
+      "effects": [
+        {
+          "type": "ShopSellPrice_Money_Increase",
+          "value": 5,
+          "target": "pal"
+        },
+        {
+          "type": "ShopBuyPrice_Money_Increase",
+          "value": -5,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Test_PalEgg_HatchingSpeed_Up",
+      "slug": "philanthropist",
+      "name": "Philanthropist",
+      "rank": 3,
+      "tier": "gold",
+      "category": "work",
+      "effect": "Breeding speed at a Breeding Farm +100%",
+      "effects": [
+        {
+          "type": "BreedSpeed",
+          "value": 100,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ReloadSpeedUp_Passive",
+      "slug": "reload-master",
+      "name": "Reload Master",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Player reload speed +4%",
+      "effects": [
+        {
+          "type": "ReloadSpeedUp",
+          "value": 4,
+          "target": "player"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "MoveSpeed_up_2",
+      "slug": "runner",
+      "name": "Runner",
+      "rank": 3,
+      "tier": "gold",
+      "category": "movement",
+      "effect": "Movement speed +20%",
+      "effects": [
+        {
+          "type": "MoveSpeed",
+          "value": 20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "CoolTimeReduction_Up_1",
+      "slug": "serenity",
+      "name": "Serenity",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Active skill cooldown −30%, Attack +10%",
+      "effects": [
+        {
+          "type": "ActiveSkillCoolTime_Decrease",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "ShotAttack",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "SelfDeathAddItemDrop_up_2",
+      "slug": "service-minded",
+      "name": "Service-Minded",
+      "rank": 3,
+      "tier": "gold",
+      "category": "utility",
+      "effect": "Item drops from this Pal +50%",
+      "effects": [
+        {
+          "type": "SelfDeathAddItemDrop",
+          "value": 50,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Leaf_2_PAL",
+      "slug": "spirit-emperor",
+      "name": "Spirit Emperor",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Grass damage dealt +30%",
+      "effects": [
+        {
+          "type": "ElementBoost_Leaf",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "lyleen",
+          "name": "Lyleen"
+        }
+      ]
+    },
+    {
+      "id": "TrainerDEF_UP_1",
+      "slug": "stronghold-strategist",
+      "name": "Stronghold Strategist",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Player defense +10%",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": 10,
+          "target": "player"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "TrainerATK_UP_1",
+      "slug": "vanguard",
+      "name": "Vanguard",
+      "rank": 3,
+      "tier": "gold",
+      "category": "combat",
+      "effect": "Player attack +10%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 10,
+          "target": "player"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PlayerSP_DecreaseRate_Passive",
+      "slug": "wellness-watcher",
+      "name": "Wellness Watcher",
+      "rank": 3,
+      "tier": "gold",
+      "category": "movement",
+      "effect": "Player stamina use −5%",
+      "effects": [
+        {
+          "type": "PlayerSP_DecreaseRate",
+          "value": -5,
+          "target": "player"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_Sanity_Down_2",
+      "slug": "workaholic",
+      "name": "Workaholic",
+      "rank": 3,
+      "tier": "gold",
+      "category": "work",
+      "effect": "SAN drain −15%",
+      "effects": [
+        {
+          "type": "Sanity_Decrease",
+          "value": -15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Deffence_up2_2",
+      "slug": "heavyweight",
+      "name": "Heavyweight",
+      "rank": 2,
+      "tier": "silver",
+      "category": "combat",
+      "effect": "Defense +20%, Immune to knockback",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": 20,
+          "target": "pal"
+        },
+        {
+          "type": "KnockbackInvalid_ForPassiveSkill",
+          "value": 0,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll",
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "aegidron",
+          "name": "Aegidron"
+        },
+        {
+          "slug": "braloha",
+          "name": "Braloha"
+        },
+        {
+          "slug": "broncherry",
+          "name": "Broncherry"
+        },
+        {
+          "slug": "broncherry-aqua",
+          "name": "Broncherry Aqua"
+        },
+        {
+          "slug": "dualith",
+          "name": "Dualith"
+        },
+        {
+          "slug": "dualith-noct",
+          "name": "Dualith Noct"
+        },
+        {
+          "slug": "kingpaca",
+          "name": "Kingpaca"
+        },
+        {
+          "slug": "kingpaca-cryst",
+          "name": "Kingpaca Cryst"
+        },
+        {
+          "slug": "knocklem",
+          "name": "Knocklem"
+        },
+        {
+          "slug": "knocklem-ignis",
+          "name": "Knocklem Ignis"
+        },
+        {
+          "slug": "mammorest",
+          "name": "Mammorest"
+        },
+        {
+          "slug": "mammorest-cryst",
+          "name": "Mammorest Cryst"
+        },
+        {
+          "slug": "pierdon",
+          "name": "Pierdon"
+        },
+        {
+          "slug": "pierdon-cryst",
+          "name": "Pierdon Cryst"
+        },
+        {
+          "slug": "reptyro",
+          "name": "Reptyro"
+        },
+        {
+          "slug": "reptyro-cryst",
+          "name": "Reptyro Cryst"
+        },
+        {
+          "slug": "silvegis",
+          "name": "Silvegis"
+        },
+        {
+          "slug": "wumpo",
+          "name": "Wumpo"
+        },
+        {
+          "slug": "wumpo-botan",
+          "name": "Wumpo Botan"
+        }
+      ]
+    },
+    {
+      "id": "Noukin",
+      "slug": "musclehead",
+      "name": "Musclehead",
+      "rank": 2,
+      "tier": "silver",
+      "category": "combat",
+      "effect": "Attack +30%, Work speed −50%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "CraftSpeed",
+          "value": -50,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementResist_Normal_1_PAL",
+      "slug": "abnormal",
+      "name": "Abnormal",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Neutral damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Normal",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll",
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "lovander",
+          "name": "Lovander"
+        }
+      ]
+    },
+    {
+      "id": "PAL_oraora",
+      "slug": "aggressive",
+      "name": "Aggressive",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Attack +10%, Defense −10%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 10,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": -10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Dragon_1_PAL",
+      "slug": "blood-of-the-dragon",
+      "name": "Blood of the Dragon",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Dragon damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Dragon",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementResist_Leaf_1_PAL",
+      "slug": "botanical-barrier",
+      "name": "Botanical Barrier",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Grass damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Leaf",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_ALLAttack_up1",
+      "slug": "brave",
+      "name": "Brave",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Attack +10%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Thunder_1_PAL",
+      "slug": "capacitor",
+      "name": "Capacitor",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Electric damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Electricity",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementResist_Dark_1_PAL",
+      "slug": "cheery",
+      "name": "Cheery",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Dark damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Dark",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Ice_1_PAL",
+      "slug": "coldblooded",
+      "name": "Coldblooded",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Ice damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Ice",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_conceited",
+      "slug": "conceited",
+      "name": "Conceited",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "work",
+      "effect": "Work speed +10%, Defense −10%",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": 10,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": -10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_FullStomach_Down_1",
+      "slug": "dainty-eater",
+      "name": "Dainty Eater",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "work",
+      "effect": "Hunger drain −10%",
+      "effects": [
+        {
+          "type": "FullStomatch_Decrease",
+          "value": -10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementResist_Dragon_1_PAL",
+      "slug": "dragonkiller",
+      "name": "Dragonkiller",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Dragon damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Dragon",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementResist_Earth_1_PAL",
+      "slug": "earthquake-resistant",
+      "name": "Earthquake Resistant",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Ground damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Earth",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "SalePrice_Up_2",
+      "slug": "fine-furs",
+      "name": "Fine Furs",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "utility",
+      "effect": "Item sell price +3%, Item buy price −3%",
+      "effects": [
+        {
+          "type": "ShopSellPrice_Money_Increase",
+          "value": 3,
+          "target": "pal"
+        },
+        {
+          "type": "ShopBuyPrice_Money_Increase",
+          "value": -3,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Stamina_Up_2",
+      "slug": "fit-as-a-fiddle",
+      "name": "Fit as a Fiddle",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "movement",
+      "effect": "Max stamina (mounts only) +25%",
+      "effects": [
+        {
+          "type": "PalSP_Increase",
+          "value": 25,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Leaf_1_PAL",
+      "slug": "fragrant-foliage",
+      "name": "Fragrant Foliage",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Grass damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Leaf",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Deffence_up1",
+      "slug": "hard-skin",
+      "name": "Hard Skin",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Defense +10%",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll",
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "astegon",
+          "name": "Astegon"
+        },
+        {
+          "slug": "digtoise",
+          "name": "Digtoise"
+        },
+        {
+          "slug": "warsect",
+          "name": "Warsect"
+        },
+        {
+          "slug": "warsect-terra",
+          "name": "Warsect Terra"
+        }
+      ]
+    },
+    {
+      "id": "ElementResist_Ice_1_PAL",
+      "slug": "heated-body",
+      "name": "Heated Body",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Ice damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Ice",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_rude",
+      "slug": "hooligan",
+      "name": "Hooligan",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Attack +15%, Work speed −10%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 15,
+          "target": "pal"
+        },
+        {
+          "type": "CraftSpeed",
+          "value": -10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll",
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "gorirat",
+          "name": "Gorirat"
+        },
+        {
+          "slug": "gorirat-terra",
+          "name": "Gorirat Terra"
+        }
+      ]
+    },
+    {
+      "id": "ElementBoost_Aqua_1_PAL",
+      "slug": "hydromaniac",
+      "name": "Hydromaniac",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Water damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Water",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "CoolTimeReduction_Up_2",
+      "slug": "impatient",
+      "name": "Impatient",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Active skill cooldown −15%",
+      "effects": [
+        {
+          "type": "ActiveSkillCoolTime_Decrease",
+          "value": 15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Nocturnal",
+      "slug": "insomnia",
+      "name": "Insomnia",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "work",
+      "effect": "Doesn't sleep, works through the night",
+      "effects": [
+        {
+          "type": "Nocturnal",
+          "value": 0,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementResist_Thunder_1_PAL",
+      "slug": "insulated-body",
+      "name": "Insulated Body",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Electric damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Electricity",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_masochist",
+      "slug": "masochist",
+      "name": "Masochist",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Defense +15%, Attack −15%",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": 15,
+          "target": "pal"
+        },
+        {
+          "type": "ShotAttack",
+          "value": -15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "MoveSpeed_up_1",
+      "slug": "nimble",
+      "name": "Nimble",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "movement",
+      "effect": "Movement speed +10%",
+      "effects": [
+        {
+          "type": "MoveSpeed",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Alien",
+      "slug": "otherworldly-cells",
+      "name": "Otherworldly Cells",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Attack +10%, Fire damage taken −15%, Electric damage dealt +15%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 10,
+          "target": "pal"
+        },
+        {
+          "type": "ElementResist_Fire",
+          "value": 15,
+          "target": "pal"
+        },
+        {
+          "type": "ElementBoost_Electricity",
+          "value": 15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "xenogard",
+          "name": "Xenogard"
+        },
+        {
+          "slug": "xenolord",
+          "name": "Xenolord"
+        },
+        {
+          "slug": "xenovader",
+          "name": "Xenovader"
+        }
+      ]
+    },
+    {
+      "id": "PAL_Sanity_Down_1",
+      "slug": "positive-thinker",
+      "name": "Positive Thinker",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "work",
+      "effect": "SAN drain −10%",
+      "effects": [
+        {
+          "type": "Sanity_Decrease",
+          "value": -10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Earth_1_PAL",
+      "slug": "power-of-gaia",
+      "name": "Power of Gaia",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Ground damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Earth",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Fire_1_PAL",
+      "slug": "pyromaniac",
+      "name": "Pyromaniac",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Fire damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Fire",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_sadist",
+      "slug": "sadist",
+      "name": "Sadist",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Attack +15%, Defense −15%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": 15,
+          "target": "pal"
+        },
+        {
+          "type": "Defense",
+          "value": -15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll",
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "splatterina",
+          "name": "Splatterina"
+        }
+      ]
+    },
+    {
+      "id": "CraftSpeed_up1",
+      "slug": "serious",
+      "name": "Serious",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "work",
+      "effect": "Work speed +20%",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": 20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "SwimSpeed_up_1",
+      "slug": "sleek-stroke",
+      "name": "Sleek Stroke",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "movement",
+      "effect": "Swim speed +30%",
+      "effects": [
+        {
+          "type": "SwimSpeed",
+          "value": 30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Normal_1_PAL",
+      "slug": "spirit-of-zen",
+      "name": "Spirit of Zen",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Neutral damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Normal",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementResist_Fire_1_PAL",
+      "slug": "suntan-lover",
+      "name": "Suntan Lover",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Fire damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Fire",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementBoost_Dark_1_PAL",
+      "slug": "veil-of-darkness",
+      "name": "Veil of Darkness",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Dark damage dealt +10%",
+      "effects": [
+        {
+          "type": "ElementBoost_Dark",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "ElementResist_Aqua_1_PAL",
+      "slug": "waterproof",
+      "name": "Waterproof",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "combat",
+      "effect": "Water damage taken −10%",
+      "effects": [
+        {
+          "type": "ElementResist_Water",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_CorporateSlave",
+      "slug": "work-slave",
+      "name": "Work Slave",
+      "rank": 1,
+      "tier": "bronze",
+      "category": "work",
+      "effect": "Work speed +30%, Attack −30%",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": 30,
+          "target": "pal"
+        },
+        {
+          "type": "ShotAttack",
+          "value": -30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "CraftSpeed_down1",
+      "slug": "clumsy",
+      "name": "Clumsy",
+      "rank": -1,
+      "tier": "negative",
+      "category": "work",
+      "effect": "Work speed −10%",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": -10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_ALLAttack_down1",
+      "slug": "coward",
+      "name": "Coward",
+      "rank": -1,
+      "tier": "negative",
+      "category": "combat",
+      "effect": "Attack −10%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": -10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll",
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "cattiva",
+          "name": "Cattiva"
+        }
+      ]
+    },
+    {
+      "id": "Deffence_down1",
+      "slug": "downtrodden",
+      "name": "Downtrodden",
+      "rank": -1,
+      "tier": "negative",
+      "category": "combat",
+      "effect": "Defense −10%",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": -10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "CoolTimeReduction_Down_1",
+      "slug": "easygoing",
+      "name": "Easygoing",
+      "rank": -1,
+      "tier": "negative",
+      "category": "combat",
+      "effect": "Active skill cooldown +15%",
+      "effects": [
+        {
+          "type": "ActiveSkillCoolTime_Decrease",
+          "value": -15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_FullStomach_Up_1",
+      "slug": "glutton",
+      "name": "Glutton",
+      "rank": -1,
+      "tier": "negative",
+      "category": "work",
+      "effect": "Hunger drain +10%",
+      "effects": [
+        {
+          "type": "FullStomatch_Decrease",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll",
+        "natural"
+      ],
+      "naturalPals": [
+        {
+          "slug": "relaxaurus",
+          "name": "Relaxaurus"
+        }
+      ]
+    },
+    {
+      "id": "NonKilling",
+      "slug": "mercy-hit",
+      "name": "Mercy Hit",
+      "rank": -1,
+      "tier": "negative",
+      "category": "combat",
+      "effect": "Never brings a target below 1 HP",
+      "effects": [
+        {
+          "type": "NonKilling",
+          "value": 0,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "NightOwl",
+      "slug": "night-owl",
+      "name": "Night Owl",
+      "rank": -1,
+      "tier": "negative",
+      "category": "work",
+      "effect": "Naps during the day (nocturnal)",
+      "effects": [
+        {
+          "type": "NightOwl",
+          "value": 0,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "SalePrice_Down_1",
+      "slug": "shabby",
+      "name": "Shabby",
+      "rank": -1,
+      "tier": "negative",
+      "category": "utility",
+      "effect": "Item sell price −10%, Item buy price +10%",
+      "effects": [
+        {
+          "type": "ShopSellPrice_Money_Increase",
+          "value": -10,
+          "target": "pal"
+        },
+        {
+          "type": "ShopBuyPrice_Money_Increase",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Stamina_Down_1",
+      "slug": "sickly",
+      "name": "Sickly",
+      "rank": -1,
+      "tier": "negative",
+      "category": "movement",
+      "effect": "Max stamina (mounts only) −25%",
+      "effects": [
+        {
+          "type": "PalSP_Increase",
+          "value": -25,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_Sanity_Up_1",
+      "slug": "unstable",
+      "name": "Unstable",
+      "rank": -1,
+      "tier": "negative",
+      "category": "work",
+      "effect": "SAN drain +10%",
+      "effects": [
+        {
+          "type": "Sanity_Decrease",
+          "value": 10,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_FullStomach_Up_2",
+      "slug": "bottomless-stomach",
+      "name": "Bottomless Stomach",
+      "rank": -2,
+      "tier": "negative",
+      "category": "work",
+      "effect": "Hunger drain +15%",
+      "effects": [
+        {
+          "type": "FullStomatch_Decrease",
+          "value": 15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_Sanity_Up_2",
+      "slug": "destructive",
+      "name": "Destructive",
+      "rank": -2,
+      "tier": "negative",
+      "category": "work",
+      "effect": "SAN drain +15%",
+      "effects": [
+        {
+          "type": "Sanity_Decrease",
+          "value": 15,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "Deffence_down2",
+      "slug": "brittle",
+      "name": "Brittle",
+      "rank": -3,
+      "tier": "negative",
+      "category": "combat",
+      "effect": "Defense −20%",
+      "effects": [
+        {
+          "type": "Defense",
+          "value": -20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "PAL_ALLAttack_down2",
+      "slug": "pacifist",
+      "name": "Pacifist",
+      "rank": -3,
+      "tier": "negative",
+      "category": "combat",
+      "effect": "Attack −20%",
+      "effects": [
+        {
+          "type": "ShotAttack",
+          "value": -20,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    },
+    {
+      "id": "CraftSpeed_down2",
+      "slug": "slacker",
+      "name": "Slacker",
+      "rank": -3,
+      "tier": "negative",
+      "category": "work",
+      "effect": "Work speed −30%",
+      "effects": [
+        {
+          "type": "CraftSpeed",
+          "value": -30,
+          "target": "pal"
+        }
+      ],
+      "obtain": [
+        "randomRoll"
+      ],
+      "naturalPals": []
+    }
+  ]
+}

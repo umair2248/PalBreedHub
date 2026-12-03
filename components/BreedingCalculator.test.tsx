@@ -95,4 +95,50 @@ describe("BreedingCalculator", () => {
     await user.type(input, "Panthalus");
     expect(screen.getByText("No Pal found")).toBeTruthy();
   });
+
+  describe("passive skills section", () => {
+    async function openPassives(user: ReturnType<typeof userEvent.setup>) {
+      await user.click(screen.getByRole("button", { name: /Passive skills \(optional\)/ }));
+      return screen.findByRole("combobox", { name: /Parent 1 passives/ });
+    }
+
+    async function addPassive(user: ReturnType<typeof userEvent.setup>, parent: string, name: string) {
+      const select = screen.getByRole("combobox", { name: new RegExp(`${parent} passives`) });
+      await user.selectOptions(select, within(select).getByRole("option", { name }));
+    }
+
+    it("stays closed until opened", () => {
+      setup();
+      expect(screen.queryByRole("combobox", { name: /Parent 1 passives/ })).toBeNull();
+    });
+
+    it("estimates the odds for the picked passives", async () => {
+      const user = setup();
+      await openPassives(user);
+      await addPassive(user, "Parent 1", "Demon God");
+      await addPassive(user, "Parent 2", "Swift");
+      const chances = screen.getAllByTestId("inherit-chance").map((el) => el.textContent);
+      expect(chances).toEqual(["60%", "49%"]);
+      expect(screen.getByText("Estimate")).toBeTruthy();
+    });
+
+    it("leaves negative passives out of the wanted set", async () => {
+      const user = setup();
+      await openPassives(user);
+      await addPassive(user, "Parent 1", "Demon God");
+      await addPassive(user, "Parent 2", "Coward");
+      expect(screen.getByRole("button", { name: "Coward", pressed: false })).toBeTruthy();
+      // 1 of 2 pooled passives wanted: .4*.5 + .6 = 80%
+      expect(screen.getAllByTestId("inherit-chance")[0].textContent).toBe("80%");
+      await user.click(screen.getByRole("button", { name: "Remove Coward" }));
+      expect(screen.getAllByTestId("inherit-chance")[0].textContent).toBe("100%");
+    });
+
+    it("explains the rules", async () => {
+      const user = setup();
+      await openPassives(user);
+      await user.click(screen.getByRole("button", { name: /How is this calculated/ }));
+      expect(screen.getByRole("note").textContent).toContain("40%, 30%, 20%, 10%");
+    });
+  });
 });

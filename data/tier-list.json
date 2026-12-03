@@ -1,0 +1,72 @@
+{
+  "updated": "2026-12-04",
+  "note": "Edit the ranks here. Each Pal needs a valid slug from data/pals.json and a tier (S, A, B, C or D). 'reason' is shown on the page; S-tier Pals also get it in the 'Why S tier' section, so write a real explanation for them. A Pal may appear only once. Run `npm test` after editing.",
+  "tiers": {
+    "S": [
+      { "slug": "jetragon", "reason": "The best mount in the game. Jetragon flies faster than any other Pal, so it cuts travel time across the whole map, and Gathering 8 means it still earns its place at a base when you are not riding it. Breed it once and every trip gets shorter." },
+      { "slug": "anubis", "reason": "The best all-round base worker you can get early. Handiwork 6, Mining 6 and Transporting 4 cover crafting, ore and hauling with one Pal, and it is a strong Ground fighter on top. It is also easy to breed (Azurmane + Roujay is the simplest pair), which is why almost every base runs at least one." },
+      { "slug": "orserk", "reason": "Electricity 8 is the highest in the game, so one Orserk powers a whole row of electric machines on its own. It also has Handiwork 3 and Transporting 4, and its Dragon/Electric typing hits hard in combat." },
+      { "slug": "jormuntide-ignis", "reason": "Kindling 7 makes it one of the best furnace and cooking Pals you can breed. It smelts high-tier ingots very fast, and its Fire/Dragon moves make it a strong fighter for late-game bosses." },
+      { "slug": "shadowbeak", "reason": "One of the hardest-hitting Dark Pals and a fast flying mount. It has almost no base value (Gathering 2), but as a fighter for towers, raids and bosses it is near the top of the list." },
+      { "slug": "blazamut-ryu", "reason": "Mining 7 plus Kindling 6 on one Pal, with Dragon/Fire damage that melts most bosses. It is a top-tier mining Pal for late-game ore and a damage dealer at the same time." },
+      { "slug": "lyleen-noct", "reason": "Medicine 7 is one of the highest in the game, and Handiwork 5 and Gathering 6 make it useful far beyond the medicine bench. A strong pick for any late-game base." }
+    ],
+    "A": [
+      { "slug": "frostallion", "reason": "Cooling 7 keeps a whole fridge stocked, and it is a fast legendary flying mount." },
+      { "slug": "necromus", "reason": "Legendary ground mount with Lumbering 6 and Mining 6. Strong Dark fighter." },
+      { "slug": "paladius", "reason": "Necromus' partner: Lumbering 6, Mining 6 and a fast ground mount." },
+      { "slug": "astegon", "reason": "Mining 7 and Handiwork 3 with heavy Dragon/Dark damage." },
+      { "slug": "knocklem", "reason": "Mining 7 and Transporting 7: an ore mine and a hauler in one." },
+      { "slug": "aegidron", "reason": "Mining 8, the highest in the game. Pure ore machine." },
+      { "slug": "shaolong", "reason": "Watering 8 and Gathering 5. The best Water worker." },
+      { "slug": "lyleen", "reason": "Planting 7, Handiwork 5, Medicine 5. A great farm and crafting Pal." },
+      { "slug": "selyne", "reason": "Handiwork 7 and Medicine 6. A top crafter." },
+      { "slug": "dandilord", "reason": "Planting 8: the best farm Pal, with Handiwork 6 on top." },
+      { "slug": "silvance", "reason": "Medicine 8 and Handiwork 6." },
+      { "slug": "bastigor", "reason": "Cooling 8 with Lumbering 6 and Mining 5." },
+      { "slug": "hartalis", "reason": "Gathering 7 and Lumbering 7 on one Pal." },
+      { "slug": "faleris", "reason": "Kindling 6 and a fast flying mount early in the late game." }
+    ],
+    "B": [
+      { "slug": "grizzbolt", "reason": "Electricity 5 and Handiwork 4. Strong mid-game worker and fighter." },
+      { "slug": "suzaku", "reason": "Kindling 5 and a good flying mount." },
+      { "slug": "jormuntide", "reason": "Watering 7. Great for crops and water production." },
+      { "slug": "relaxaurus-lux", "reason": "Electricity 4 and solid Dragon/Electric damage." },
+      { "slug": "penking", "reason": "Handiwork 2, Mining 3, Transporting 3, Cooling 2. Cheap all-rounder and an Anubis parent." },
+      { "slug": "quivern", "reason": "Mining 4 and Transporting 5, plus an easy flying mount." },
+      { "slug": "wumpo", "reason": "Transporting 6, Lumbering 5 and Cooling 5." },
+      { "slug": "mammorest", "reason": "Planting, Lumbering and Mining 4. Tanky ground mount." },
+      { "slug": "helzephyr-lux", "reason": "Electricity 4 and Transporting 5, plus a flying mount." },
+      { "slug": "beakon", "reason": "Electricity 4, Transporting 5 and a flying mount." },
+      { "slug": "warsect", "reason": "Lumbering 4 and Transporting 5. Sturdy mid-game worker." },
+      { "slug": "dualith", "reason": "Mining 6, Transporting 6 and Lumbering 5." },
+      { "slug": "elizabee", "reason": "Planting, Handiwork, Gathering and Medicine 4." },
+      { "slug": "kingpaca-cryst", "reason": "Cooling 4 and a tanky ground mount." }
+    ],
+    "C": [
+      { "slug": "pyrin", "reason": "Kindling 4 and an early fast ground mount." },
+      { "slug": "digtoise", "reason": "Mining 4 early in the game." },
+      { "slug": "vanwyrm", "reason": "Early flying mount with Kindling 2 and Transporting 3." },
+      { "slug": "tombat", "reason": "Mining 3 and an early flying mount." },
+      { "slug": "eikthyrdeer", "reason": "Lumbering 2 and an early ground mount with a double jump." },
+      { "slug": "fenglope", "reason": "Lumbering 3 and a fast early mount." },
+      { "slug": "lunaris", "reason": "Handiwork 4 early in the game." },
+      { "slug": "sibelyx", "reason": "Medicine, Cooling and Farming 3." },
+      { "slug": "chillet", "reason": "Cooling 2 and an early ground mount." },
+      { "slug": "kitsun", "reason": "Kindling 3 for early furnaces." },
+      { "slug": "dinossom", "reason": "Planting 3 and Lumbering 3." },
+      { "slug": "nitewing", "reason": "The first flying mount most players get." },
+      { "slug": "elphidran", "reason": "Lumbering 3 and an early flying mount." }
+    ],
+    "D": [
+      { "slug": "croajiro", "reason": "Level 1 work only. Fine as a first Water Pal, then replace it." },
+      { "slug": "direhowl", "reason": "Early ground mount, but outclassed quickly." },
+      { "slug": "dazzi", "reason": "Electricity 3, but a weak fighter." },
+      { "slug": "prunelia", "reason": "Low work levels across the board." },
+      { "slug": "sweepa", "reason": "Cooling 3 only; better coolers come soon." },
+      { "slug": "xenovader", "reason": "Lumbering 3 and Transporting 2. Little reason to keep it." },
+      { "slug": "gildane", "reason": "Gathering 5 and nothing else." },
+      { "slug": "tetroise", "reason": "Mining 4, but slow. Its Primo variant does the job better." }
+    ]
+  }
+}

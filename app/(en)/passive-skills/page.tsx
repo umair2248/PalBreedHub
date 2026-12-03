@@ -1,7 +1,7 @@
-import InfoView, { infoMetadata } from "@/views/InfoView";
+import PassivesView, { passivesMetadata } from "@/views/PassivesView";
 
-export const metadata = infoMetadata("passives", "en");
+export const metadata = passivesMetadata("en");
 
 export default function Page() {
-  return <InfoView page="passives" locale="en" />;
+  return <PassivesView locale="en" />;
 }
