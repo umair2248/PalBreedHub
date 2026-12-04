@@ -414,6 +414,8 @@ const ja: Dictionary = {
     reasonsTitle: "すべての評価理由",
     updated: "最終更新: {date}",
     reasonNote: "理由は英語で表示されます。",
+    moreTitle: "その他のティアリスト",
+    moreText: "役割別のティアリスト：最強の飛行マウント、地上マウント、拠点作業、戦闘パル（英語）。",
   },
   pages: {
     comingSoon: "近日公開",

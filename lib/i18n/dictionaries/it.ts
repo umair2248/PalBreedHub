@@ -416,6 +416,8 @@ const it: Dictionary = {
     reasonsTitle: "Ogni scelta spiegata",
     updated: "Ultimo aggiornamento: {date}",
     reasonNote: "Le spiegazioni sono in inglese.",
+    moreTitle: "Altre tier list",
+    moreText: "Tier list per ruolo: le migliori cavalcature volanti e terrestri, lavoratori di base e combattenti (in inglese).",
   },
   pages: {
     comingSoon: "Prossimamente",

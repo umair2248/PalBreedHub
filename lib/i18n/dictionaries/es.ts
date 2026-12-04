@@ -416,6 +416,8 @@ const es: Dictionary = {
     reasonsTitle: "Cada elección explicada",
     updated: "Última actualización: {date}",
     reasonNote: "Las explicaciones están en inglés.",
+    moreTitle: "Más tier lists",
+    moreText: "Tier lists por función: las mejores monturas voladoras y terrestres, trabajadores de base y luchadores (en inglés).",
   },
   pages: {
     comingSoon: "Próximamente",

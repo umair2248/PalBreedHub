@@ -7,6 +7,7 @@ import { OG_IMAGE, SITE_NAME } from "@/components/site-links";
 import { faqJsonLd, loadPageContent } from "@/lib/content";
 import { LOCALE_INFO, fmt, getDictionary, localePath, type Locale } from "@/lib/i18n";
 import { breadcrumbJsonLd, pageAlternates } from "@/lib/seo";
+import { SUB_TIER_LISTS, subTierListPath } from "@/lib/sub-tier-lists";
 import { TIER_LIST_TIERS, TIER_LIST_UPDATED, tierEntries, tierList, tierListElements } from "@/lib/tier-list";
 import { INFO_PATHS } from "./InfoView";
 
@@ -54,6 +55,7 @@ export default function TierListView({ locale }: { locale: Locale }) {
   const toc = [
     { href: "#tiers", label: tl.legendTitle },
     { href: "#tier-list", label: title },
+    { href: "#more-tier-lists", label: tl.moreTitle },
     { href: "#s-tier", label: tl.whyTitle },
     { href: "#reasons", label: tl.reasonsTitle },
     ...content.sections.map((s) => ({ href: `#${s.id}`, label: s.heading })),
@@ -125,6 +127,31 @@ export default function TierListView({ locale }: { locale: Locale }) {
       <section id="tier-list" className="mx-auto flex w-full max-w-7xl scroll-mt-20 flex-col gap-4">
         <h2 className="text-2xl font-black tracking-tight">{title}</h2>
         <TierListBoard pals={board} elements={tierListElements()} />
+      </section>
+
+      <section id="more-tier-lists" className="mx-auto flex w-full max-w-7xl scroll-mt-20 flex-col gap-4">
+        <div className="flex flex-col gap-2">
+          <h2 className="text-2xl font-black tracking-tight">{tl.moreTitle}</h2>
+          <p className="max-w-3xl text-muted">{tl.moreText}</p>
+        </div>
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {Object.values(SUB_TIER_LISTS).map((list) => (
+            <li key={list.slug}>
+              {/* The sub lists are English only, so every language links to the English page */}
+              <Link
+                href={subTierListPath(list)}
+                hrefLang={locale === "en" ? undefined : "en"}
+                className="group flex h-full flex-col gap-2 rounded-2xl border border-line bg-surface p-5 transition hover:border-accent"
+              >
+                <span className="flex items-center justify-between gap-3 font-bold group-hover:text-accent">
+                  {list.heading}
+                  <ArrowIcon />
+                </span>
+                <span className="text-sm text-muted">{list.description}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section id="s-tier" className="mx-auto flex w-full max-w-7xl scroll-mt-20 flex-col gap-4">

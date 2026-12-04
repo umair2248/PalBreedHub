@@ -416,6 +416,8 @@ const fr: Dictionary = {
     reasonsTitle: "Chaque choix expliqué",
     updated: "Dernière mise à jour : {date}",
     reasonNote: "Les explications sont en anglais.",
+    moreTitle: "Autres tier lists",
+    moreText: "Des tier lists par rôle : meilleures montures volantes et terrestres, travailleurs de base et combattants (en anglais).",
   },
   pages: {
     comingSoon: "Bientôt disponible",

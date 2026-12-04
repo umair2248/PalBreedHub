@@ -1,0 +1,42 @@
+{
+  "updated": "2026-12-04",
+  "note": "Flying mount ranks. Same rules as data/tier-list.json: valid slugs, tiers S to D, each Pal once, long reasons for S tier. Run `npm test` after editing.",
+  "tiers": {
+    "S": [
+      { "slug": "jetragon", "reason": "The fastest flying mount in Palworld, and it is not close. Jetragon crosses the whole map in the time a mid-game flyer needs for one region, so once you have it every resource run, boss trip and dungeon hunt gets shorter. It is a legendary, so you either catch it at a high level or breed it late." },
+      { "slug": "frostallion", "reason": "The second-fastest legendary flyer and a much easier target than Jetragon. Frostallion keeps a high speed for long flights, and Cooling 7 means it still does a real job in your base when you park it. A great main mount for the late game." },
+      { "slug": "frostallion-noct", "reason": "The Dark variant of Frostallion flies just as well and swaps Cooling for Gathering 7. Pick it if you already have a good cooler and want a top-speed mount that also helps with harvesting at the base." }
+    ],
+    "A": [
+      { "slug": "faleris", "reason": "Fast, smooth flyer you can breed well before the legendaries, plus Kindling 6 for furnaces. Many players ride it for most of the late game." },
+      { "slug": "faleris-aqua", "reason": "Flies like Faleris and brings Watering 6 and Transporting 5 to the base instead of Kindling." },
+      { "slug": "shadowbeak", "reason": "A quick flyer that also hits very hard, so the Pal you ride is the Pal you fight with." },
+      { "slug": "xenolord", "reason": "Late-game Dark/Dragon flyer with strong speed and heavy damage." },
+      { "slug": "jormuntide-ignis", "reason": "Flying mount with Kindling 7: one of the best furnace Pals you can also ride." },
+      { "slug": "suzaku", "reason": "Fast mid-game flyer and Kindling 5. The first big speed jump for most players." },
+      { "slug": "suzaku-aqua", "reason": "Water version of Suzaku with Watering 6; same quick flight." }
+    ],
+    "B": [
+      { "slug": "astegon", "reason": "Slower in the air than the Pals above, but Mining 7 and heavy damage make it worth owning." },
+      { "slug": "jormuntide", "reason": "Flying mount with Watering 7. Good for a water base, average as a ride." },
+      { "slug": "quivern", "reason": "Easy to breed, steady flyer with good stamina, plus Mining 4 and Transporting 5." },
+      { "slug": "quivern-botan", "reason": "Grass Quivern: flies the same and adds Planting 5 for farms." },
+      { "slug": "ragnahawk", "reason": "Solid mid-game flyer with Kindling 4 and Transporting 5." },
+      { "slug": "helzephyr-lux", "reason": "Mid-game flyer with Electricity 4 and Transporting 5." },
+      { "slug": "beakon", "reason": "Quick mid-game flyer with Electricity 4 and Transporting 5." }
+    ],
+    "C": [
+      { "slug": "helzephyr", "reason": "Decent mid-game flyer, but its Lux variant does more at the base." },
+      { "slug": "vanwyrm", "reason": "Early flyer that is easy to find. Fine until Suzaku or Quivern." },
+      { "slug": "vanwyrm-cryst", "reason": "Ice Vanwyrm with Cooling 2. Same early-game flight." },
+      { "slug": "elphidran", "reason": "Early Dragon flyer with Lumbering 3. Comfortable but slow." },
+      { "slug": "elphidran-aqua", "reason": "Water Elphidran with Watering 4. Same slow, steady flight." },
+      { "slug": "tombat", "reason": "Early flyer with Mining 3. Replace it once you have a faster one." },
+      { "slug": "nitewing", "reason": "The first flying mount most players get. Slow, but it gets you off the ground." }
+    ],
+    "D": [
+      { "slug": "galeclaw", "reason": "Only a glider: it slows your fall but cannot fly on its own." },
+      { "slug": "celaray", "reason": "Glider only. Useful before you have any real flying mount." }
+    ]
+  }
+}

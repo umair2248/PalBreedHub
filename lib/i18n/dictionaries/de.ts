@@ -417,6 +417,8 @@ const de: Dictionary = {
     reasonsTitle: "Jede Wahl erklärt",
     updated: "Zuletzt aktualisiert: {date}",
     reasonNote: "Die Begründungen sind auf Englisch.",
+    moreTitle: "Weitere Tier-Listen",
+    moreText: "Tier-Listen für eine Aufgabe: die besten Flug- und Bodenreittiere, Basisarbeiter und Kämpfer (auf Englisch).",
   },
   pages: {
     comingSoon: "Demnächst",

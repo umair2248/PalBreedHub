@@ -1,0 +1,54 @@
+{
+  "updated": "2026-12-04",
+  "note": "Base worker ranks. Work levels in the reasons must match data/pals.json. Same rules as data/tier-list.json. Run `npm test` after editing.",
+  "tiers": {
+    "S": [
+      { "slug": "anubis", "reason": "The best base worker you can get early. Handiwork 6, Mining 6 and Transporting 4 cover crafting, ore and hauling with one Pal, and it is easy to breed from common parents (Azurmane + Roujay is the simplest pair). Almost every base should run at least one." },
+      { "slug": "solenne", "reason": "Handiwork 8 is the highest crafting level in Palworld 1.0, so Solenne finishes weapons, armor and spheres faster than any other Pal. Gathering 4 and Transporting 2 mean it never stands idle between jobs." },
+      { "slug": "renjishi", "reason": "Kindling 8, the highest in the game, plus Handiwork 6, Gathering 5 and Transporting 5. One Renjishi runs your furnaces and kitchen, then crafts and hauls when the fires are done." },
+      { "slug": "orserk", "reason": "Electricity 8 is the highest in the game, so one Orserk powers a whole row of electric machines on its own. Handiwork 3 and Transporting 4 keep it busy when the power is not needed." },
+      { "slug": "knocklem", "reason": "Mining 7 and Transporting 7 on one Pal: it breaks ore and carries it to the chests itself, which keeps a mining base running without a separate hauler. Gathering 4 is a bonus." },
+      { "slug": "dandilord", "reason": "Planting 8 is the best farm level in the game, and Handiwork 6 and Medicine 6 make it useful well beyond the fields. The best single Pal for a farm base." },
+      { "slug": "bastigor", "reason": "Cooling 8, the highest in the game, keeps a fridge running on its own. Lumbering 6 and Mining 5 make it a real worker on top of that, not just a cooler." }
+    ],
+    "A": [
+      { "slug": "aegidron", "reason": "Mining 8, the highest in the game. A pure ore machine." },
+      { "slug": "shaolong", "reason": "Watering 8 and Gathering 5. The best Water worker." },
+      { "slug": "silvance", "reason": "Medicine 8 and Handiwork 6. Top medicine and crafting Pal." },
+      { "slug": "celesdir-noct", "reason": "Lumbering 8, the highest in the game, plus Gathering 4." },
+      { "slug": "lyleen-noct", "reason": "Medicine 7, Gathering 6 and Handiwork 5." },
+      { "slug": "selyne", "reason": "Handiwork 7 and Medicine 6. A top crafter." },
+      { "slug": "jormuntide-ignis", "reason": "Kindling 7 and nothing else, but it is very good at it." },
+      { "slug": "flaracle", "reason": "Kindling 7 and Handiwork 6: furnace and crafting in one." },
+      { "slug": "dupin", "reason": "Kindling 7, Handiwork 5 and Medicine 4." },
+      { "slug": "hartalis", "reason": "Gathering 7 and Lumbering 7 on one Pal." },
+      { "slug": "dualith", "reason": "Mining 6, Transporting 6, Lumbering 5. A great all-rounder." }
+    ],
+    "B": [
+      { "slug": "lyleen", "reason": "Planting 7, Gathering 6, Handiwork 5 and Medicine 5." },
+      { "slug": "venusa", "reason": "Handiwork 6, Gathering 6 and Medicine 5." },
+      { "slug": "wistella", "reason": "Handiwork 6 and Medicine 6." },
+      { "slug": "lapure", "reason": "Handiwork 6 and Gathering 5." },
+      { "slug": "ophydia", "reason": "Planting 7 and Watering 5 for farms." },
+      { "slug": "wumpo", "reason": "Transporting 6, Lumbering 5 and Cooling 5." },
+      { "slug": "blazamut", "reason": "Mining 7 and Kindling 6, but hard to get and big for small bases." },
+      { "slug": "grizzbolt", "reason": "Electricity 5, Handiwork 4 and Transporting 5 in the mid game." },
+      { "slug": "elizabee", "reason": "Planting, Handiwork, Gathering and Medicine 4." }
+    ],
+    "C": [
+      { "slug": "penking", "reason": "Handiwork 2, Mining 3, Transporting 3, Cooling 2. A cheap early all-rounder." },
+      { "slug": "lunaris", "reason": "Handiwork 4 early in the game." },
+      { "slug": "mossanda", "reason": "Lumbering 4 and Transporting 4." },
+      { "slug": "digtoise", "reason": "Mining 4 early in the game." },
+      { "slug": "robinquill", "reason": "Handiwork 3 and Gathering 3, plus a little of everything." },
+      { "slug": "beegarde", "reason": "Gathering 3 and Farming 3, plus low levels in many jobs." },
+      { "slug": "kitsun", "reason": "Kindling 3 for early furnaces." }
+    ],
+    "D": [
+      { "slug": "lamball", "reason": "Level 1 work only. Fine on day one, then replace it." },
+      { "slug": "cattiva", "reason": "Level 1 in four jobs. An early helper, nothing more." },
+      { "slug": "depresso", "reason": "Level 1 work and slow. Replace it early." },
+      { "slug": "lifmunk", "reason": "Level 1 in five jobs. Useful for a few hours." }
+    ]
+  }
+}

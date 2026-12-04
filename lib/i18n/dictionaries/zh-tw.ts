@@ -412,6 +412,8 @@ const zhTW: Dictionary = {
     reasonsTitle: "每個排名的理由",
     updated: "最後更新：{date}",
     reasonNote: "理由以英文顯示。",
+    moreTitle: "更多排行榜",
+    moreText: "依用途分類的排行榜：最佳飛行坐騎、地面坐騎、據點工作和戰鬥帕魯（英文）。",
   },
   pages: {
     comingSoon: "即將推出",

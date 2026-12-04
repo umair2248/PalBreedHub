@@ -1,0 +1,40 @@
+{
+  "updated": "2026-12-04",
+  "note": "Ground mount ranks. Same rules as data/tier-list.json: valid slugs, tiers S to D, each Pal once, long reasons for S tier. Run `npm test` after editing.",
+  "tiers": {
+    "S": [
+      { "slug": "paladius", "reason": "The fastest ground mount in Palworld and one of the few that keeps up with flyers on open land. Paladius also has Lumbering 6 and Mining 6, so it is a strong base worker when you are not riding it. It is a legendary, so you get it late, but nothing on the ground beats it." },
+      { "slug": "necromus", "reason": "Paladius' Dark partner rides just as fast and has the same Lumbering 6 and Mining 6. It also hits harder in fights, which makes it the better pick if you use your mount as a fighter too." }
+    ],
+    "A": [
+      { "slug": "rayhound", "reason": "Fast Electric mount with a double jump that makes hills and cliffs easy." },
+      { "slug": "blazehowl", "reason": "Quick, sturdy Fire mount with Kindling 5 for the base." },
+      { "slug": "blazehowl-noct", "reason": "Dark Blazehowl: same speed and Kindling 5, with extra Dark damage." },
+      { "slug": "grizzbolt", "reason": "Not the fastest, but you can fire its minigun while riding. A mount and a weapon in one." }
+    ],
+    "B": [
+      { "slug": "pyrin", "reason": "One of the fastest early mounts, with Kindling 4. Easy to breed." },
+      { "slug": "pyrin-noct", "reason": "Dark Pyrin: same speed, Kindling 4 and Lumbering 3." },
+      { "slug": "fenglope", "reason": "Fast early mount with Lumbering 3." },
+      { "slug": "fenglope-lux", "reason": "Electric Fenglope with Electricity 5 for the base." },
+      { "slug": "mammorest", "reason": "Slow but very tanky, and Planting, Lumbering and Mining 4 at the base." },
+      { "slug": "kingpaca-cryst", "reason": "Tanky Ice mount with Cooling 4. Good for cold regions." },
+      { "slug": "univolt", "reason": "Mid-game Electric mount with Electricity 3." },
+      { "slug": "arsox", "reason": "Fire mount with Kindling 3 and Lumbering 2. A good early upgrade." }
+    ],
+    "C": [
+      { "slug": "eikthyrdeer", "reason": "Early mount with a double jump and Lumbering 2." },
+      { "slug": "eikthyrdeer-terra", "reason": "Ground Eikthyrdeer: same double jump and Lumbering 2." },
+      { "slug": "chillet", "reason": "Early Ice/Dragon mount. Handy, but you outgrow it fast." },
+      { "slug": "reindrix", "reason": "Ice mount with Lumbering 3 and Cooling 3." },
+      { "slug": "kingpaca", "reason": "Tough but slow. Its Cryst variant is the better ride." },
+      { "slug": "dinossom", "reason": "Early Grass/Dragon mount with Planting 3 and Lumbering 3." },
+      { "slug": "kitsun", "reason": "Early Fire mount with Kindling 3." }
+    ],
+    "D": [
+      { "slug": "direhowl", "reason": "Your first fast mount, but every Pal above outruns it later." },
+      { "slug": "melpaca", "reason": "Slow early mount. Better as a wool farm Pal." },
+      { "slug": "rushoar", "reason": "The earliest mount you can get. Replace it within a few hours." }
+    ]
+  }
+}

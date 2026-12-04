@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-04",
+  "note": "Combat ranks. Same rules as data/tier-list.json: valid slugs, tiers S to D, each Pal once, long reasons for S tier. Run `npm test` after editing.",
+  "tiers": {
+    "S": [
+      { "slug": "jetragon", "reason": "High attack, strong Dragon moves and the best mobility in the game. Jetragon kills most enemies before they reach you, and because you can fly away at any moment it is also the safest Pal to fight with. The top pick for bosses, towers and raids." },
+      { "slug": "shadowbeak", "reason": "One of the hardest-hitting Dark Pals in Palworld. Its moves deal heavy damage from range, and it stays strong all the way into the end game. Put your best combat passives on it and it carries most fights alone." },
+      { "slug": "blazamut-ryu", "reason": "Dragon/Fire typing with some of the biggest single hits in the game. It melts Grass, Ice and Dark bosses, and it can mine ore between fights with Mining 7." },
+      { "slug": "necromus", "reason": "A fast, tough Dark legendary that hits hard and rides fast, so you can reach a fight quickly and finish it. One of the most reliable late-game fighters." },
+      { "slug": "xenolord", "reason": "Dark/Dragon with very high attack and strong moves of both elements. It covers a lot of matchups on its own and is one of the strongest end-game fighters." }
+    ],
+    "A": [
+      { "slug": "paladius", "reason": "Necromus' partner. Fast, durable and hard-hitting." },
+      { "slug": "frostallion", "reason": "Strong Ice legendary. Great against Dragon and Grass bosses." },
+      { "slug": "frostallion-noct", "reason": "Dark Frostallion with high damage and a fast flight." },
+      { "slug": "jormuntide-ignis", "reason": "Fire/Dragon damage that works on many late-game bosses." },
+      { "slug": "orserk", "reason": "Dragon/Electric with strong moves and good bulk." },
+      { "slug": "astegon", "reason": "Heavy Dragon/Dark damage with good bulk." },
+      { "slug": "bellanoir-libero", "reason": "A raid boss Pal with strong Dark attacks once you own it." },
+      { "slug": "faleris", "reason": "Strong Fire attacker you can breed before the legendaries." },
+      { "slug": "suzaku-aqua", "reason": "Water attacker that counters most Fire and Ground bosses." }
+    ],
+    "B": [
+      { "slug": "anubis", "reason": "Strong Ground melee fighter early on. Better at the base later." },
+      { "slug": "grizzbolt", "reason": "Electric damage and a minigun you can fire while riding." },
+      { "slug": "relaxaurus-lux", "reason": "Solid Dragon/Electric damage in the mid game." },
+      { "slug": "blazamut", "reason": "Huge Fire hits, but slower than its Ryu variant." },
+      { "slug": "jormuntide", "reason": "Good Dragon/Water damage and bulk." },
+      { "slug": "menasting", "reason": "Tanky Dark/Ground fighter for the mid game." },
+      { "slug": "quivern", "reason": "Reliable Dragon attacker that is easy to breed." },
+      { "slug": "mammorest", "reason": "Very tanky Grass/Ground fighter." },
+      { "slug": "warsect", "reason": "Durable mid-game fighter with good Ground damage." }
+    ],
+    "C": [
+      { "slug": "penking", "reason": "Decent early Water/Ice fighter." },
+      { "slug": "rayhound", "reason": "Fast Electric attacker for the early and mid game." },
+      { "slug": "blazehowl", "reason": "Good Fire damage early on." },
+      { "slug": "pyrin", "reason": "Early Fire fighter that you can also ride." },
+      { "slug": "katress", "reason": "Useful Dark damage in the early game." },
+      { "slug": "incineram", "reason": "Early Fire/Dark fighter." }
+    ],
+    "D": [
+      { "slug": "direhowl", "reason": "Fast but fragile. Outclassed quickly." },
+      { "slug": "foxparks", "reason": "Fun as a handheld flamethrower, weak as a fighter." },
+      { "slug": "tanzee", "reason": "Can be held like a gun, but its own attacks are weak." },
+      { "slug": "depresso", "reason": "Low stats across the board." }
+    ]
+  }
+}

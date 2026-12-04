@@ -412,6 +412,8 @@ const zhCN: Dictionary = {
     reasonsTitle: "每个排名的理由",
     updated: "最后更新：{date}",
     reasonNote: "理由以英文显示。",
+    moreTitle: "更多排行榜",
+    moreText: "按用途分类的排行榜：最佳飞行坐骑、地面坐骑、据点工作和战斗帕鲁（英文）。",
   },
   pages: {
     comingSoon: "即将推出",

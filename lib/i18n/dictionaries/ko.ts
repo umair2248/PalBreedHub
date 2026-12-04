@@ -414,6 +414,8 @@ const ko: Dictionary = {
     reasonsTitle: "모든 선택 설명",
     updated: "마지막 업데이트: {date}",
     reasonNote: "설명은 영어로 표시됩니다.",
+    moreTitle: "다른 티어 리스트",
+    moreText: "역할별 티어 리스트: 최고의 비행 탈것, 지상 탈것, 거점 작업, 전투 팰 (영어).",
   },
   pages: {
     comingSoon: "준비 중",

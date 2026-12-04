@@ -428,6 +428,8 @@ const en = {
     reasonsTitle: "Every pick explained",
     updated: "Last updated: {date}",
     reasonNote: "",
+    moreTitle: "More tier lists",
+    moreText: "Tier lists for one job: the best flying mounts, ground mounts, base workers and fighters.",
   },
   pages: {
     comingSoon: "Coming soon",

@@ -3,6 +3,7 @@ import { SITE_URL } from "@/components/site-links";
 import { pals } from "@/lib/breeding";
 import { LOCALES, LOCALE_INFO, localePath } from "@/lib/i18n";
 import { PASSIVE_GUIDES, passiveGuidePath } from "@/lib/passive-guides";
+import { SUB_TIER_LISTS, subTierListPath, subTierListUpdated, type SubTierListKey } from "@/lib/sub-tier-lists";
 import { INFO_PATHS, hasInfoContent, type InfoPage } from "@/views/InfoView";
 
 export const dynamic = "force-static";
@@ -31,7 +32,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...translated, ...guides];
+  const tierLists = (Object.keys(SUB_TIER_LISTS) as SubTierListKey[]).map((key) => ({
+    url: `${SITE_URL}${subTierListPath(SUB_TIER_LISTS[key])}`,
+    lastModified: new Date(subTierListUpdated(key)),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...translated, ...guides, ...tierLists];
 }
 
 /** Info pages with real content; "Coming soon" placeholders are left out */
