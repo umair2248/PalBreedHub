@@ -62,7 +62,7 @@ The tier is the rank icon shown next to a passive in-game. Legendary (rank 5) is
 
 ### How do I get Diamond passives?
 
-Diamond passives like Remarkable Craftsmanship, Demon God and Swift are rare random rolls on caught and hatched Pals. Once you have one Pal with a Diamond passive, breed it to pass that passive down instead of hoping for another lucky roll.
+Diamond passives like Remarkable Craftsmanship, Demon God and Swift are rare random rolls on caught and hatched Pals. Once you have one Pal with a Diamond passive, breed it to pass that passive down instead of hoping for another lucky roll. Five of them, like Immortality and Babysitter, only come from [mutated Pals](/mutations/).
 
 ### How do I get rid of negative passive skills?
 

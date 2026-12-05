@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/components/site-links";
 import { pals } from "@/lib/breeding";
 import { LOCALES, LOCALE_INFO, localePath } from "@/lib/i18n";
+import { MUTATION_GUIDE } from "@/lib/mutation";
 import { PASSIVE_GUIDES, passiveGuidePath } from "@/lib/passive-guides";
 import { SUB_TIER_LISTS, subTierListPath, subTierListUpdated, type SubTierListKey } from "@/lib/sub-tier-lists";
 import { INFO_PATHS, hasInfoContent, type InfoPage } from "@/views/InfoView";
@@ -39,7 +40,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...translated, ...guides, ...tierLists];
+  const mutations = {
+    url: `${SITE_URL}${MUTATION_GUIDE.path}`,
+    lastModified: new Date(MUTATION_GUIDE.modified),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  };
+
+  return [...translated, ...guides, ...tierLists, mutations];
 }
 
 /** Info pages with real content; "Coming soon" placeholders are left out */

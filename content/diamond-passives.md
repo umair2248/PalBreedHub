@@ -34,7 +34,7 @@ Diamond passives come from five places. Knowing which one a passive uses tells y
 - **Savior** – [Hartalis](/pals/hartalis/).
 - **Siren of the Void** – [Bellanoir Libero](/pals/bellanoir-libero/).
 
-**4. Mutated Pals.** **Immortality**, **Idiosyncratic**, **Heavily Armored**, **Sky Strider** and **Babysitter** only roll on mutated Pals, never on normal ones.
+**4. Mutated Pals.** **Immortality**, **Idiosyncratic**, **Heavily Armored**, **Sky Strider** and **Babysitter** only roll on mutated Pals, never on normal ones. Mutated Pals hatch from the rare Mutated Eggs a Breeding Farm lays; our [mutations guide](/mutations/) has the odds per egg and a mutation calculator.
 
 **5. World Tree Pals.** The seven Legendary-tier passives, such as **Demon's Hand** and **Twin-Edged Holy Blade**, only roll on Pals from the World Tree.
 

@@ -88,10 +88,19 @@ export function loadPageContent(name: string, locale = "en"): PageContent {
   return isLocale(locale) ? localizeLinks(content, locale) : content;
 }
 
+/**
+ * Pages built only in English (the mutations guide, passive guides under /passive-skills/{slug}/ and
+ * sub tier lists under /tier-list/{slug}/). Links to them must keep the English URL in every language.
+ */
+export const ENGLISH_ONLY_PATH = /^\/(mutations|passive-skills\/[^/#?]+|tier-list\/[^/#?]+)\//;
+
 /** Points the site links in English fallback content ("/pals/") at the given language ("/de/pals/"). */
 function localizeLinks(content: PageContent, locale: Locale): PageContent {
   if (locale === DEFAULT_LOCALE) return content;
-  const fix = (html: string) => html.replace(/href="(\/(?!\/)[^"]*)"/g, (_, href: string) => `href="${localePath(locale, href)}"`);
+  const fix = (html: string) =>
+    html.replace(/href="(\/(?!\/)[^"]*)"/g, (_, href: string) =>
+      ENGLISH_ONLY_PATH.test(href) ? `href="${href}" hreflang="en"` : `href="${localePath(locale, href)}"`,
+    );
   return {
     sections: content.sections.map((s) => ({ ...s, html: fix(s.html) })),
     faq: content.faq.map((f) => ({ ...f, answerHtml: fix(f.answerHtml) })),

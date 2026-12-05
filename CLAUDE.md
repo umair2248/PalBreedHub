@@ -22,6 +22,8 @@ Palworld 1.0 breeding calculator at https://palbreedhub.com. Next.js App Router 
 - `content/*.md` – page text; `## Heading` sections, `## FAQ` with `### Question` items (rendered with FAQPage schema). `content/{name}.{locale}.md` overrides a language.
 - `lib/pal-profile.ts` – generated intro + Quick facts for every Pal page; `content/pals/{slug}.md` (and `{slug}.{locale}.md`) adds optional hand-written text, see `content/pals/README.md`
 - `lib/passive-guides.ts` + `views/PassiveGuideView.tsx` – English-only guides under `/passive-skills/{slug}/` (text in `content/best-crafting-passives.md`, `content/diamond-passives.md`; data tables are inserted after the section headings named in `dataBlocks()`, so keep those headings). Only `app/(en)/` has these routes; hreflang lists only en + x-default.
+- `lib/mutation.ts` + `views/MutationView.tsx` + `components/MutationCalculator.tsx` – English-only `/mutations/` guide and mutation calculator (text in `content/mutations.md`; tables go after the headings "Mutation chance per egg" and "Mutation-only passive skills"). Odds are the community-tested 1% per egg / 3% with Extravagant Vegetable Cake.
+- Links in shared content to English-only pages (`/mutations/`, `/passive-skills/{slug}/`, `/tier-list/{slug}/`) stay on the English URL in every language (`ENGLISH_ONLY_PATH` in `lib/content.ts`); add new English-only routes there.
 - `data/pals.json`, `data/unique-combos.json` – game data from MIT-licensed community datasets (sources on the About page)
 
 ## Notes
@@ -39,4 +41,4 @@ Palworld 1.0 breeding calculator at https://palbreedhub.com. Next.js App Router 
 
 ## Progress
 
-The owner follows a 60-day daily plan. Days 1–23 are done (setup, data, calculators, Pal pages, layout, i18n, legal pages incl. Terms, technical SEO, GA4, speed fixes, Breeding Guide, Breeding Combos page, internal linking review, unique Pal page content, hand-written content for the top 10 Pals, content for 10 more Pals, Breeding Chart, Breeding Path Finder). Days 31–32 are also done (Best Crafting Passives and Diamond passives guides). Next: Day 27.
+The owner follows a 60-day daily plan. Days 1–23 are done (setup, data, calculators, Pal pages, layout, i18n, legal pages incl. Terms, technical SEO, GA4, speed fixes, Breeding Guide, Breeding Combos page, internal linking review, unique Pal page content, hand-written content for the top 10 Pals, content for 10 more Pals, Breeding Chart, Breeding Path Finder). Days 31–32 are also done (Best Crafting Passives and Diamond passives guides), and Day 38 (Mutations guide + mutation calculator at /mutations/). Next: Day 27.

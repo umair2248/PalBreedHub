@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { faqJsonLd, loadPageContent, parsePageContent } from "./content";
+import { ENGLISH_ONLY_PATH, faqJsonLd, loadPageContent, parsePageContent } from "./content";
 import { PREFIXED_LOCALES } from "./i18n/config";
 
 describe("parsePageContent", () => {
@@ -70,6 +70,22 @@ describe("loadPageContent links", () => {
     const html = loadPageContent("breeding-guide", "de").sections.map((s) => s.html).join("");
     expect(html).toContain('href="/de/pals/"');
     expect(html).not.toMatch(/href="\/pals\//);
+  });
+
+  it("keeps links to English-only pages on the English URL, marked hreflang=en", () => {
+    const html = loadPageContent("breeding-guide", "de").sections.map((s) => s.html).join("");
+    expect(html).toContain('href="/mutations/" hreflang="en"');
+    expect(html).not.toContain('href="/de/mutations/"');
+  });
+
+  it("only treats the English-only pages as English-only", () => {
+    expect(ENGLISH_ONLY_PATH.test("/mutations/")).toBe(true);
+    expect(ENGLISH_ONLY_PATH.test("/passive-skills/best-crafting-passives/")).toBe(true);
+    expect(ENGLISH_ONLY_PATH.test("/tier-list/combat/")).toBe(true);
+    expect(ENGLISH_ONLY_PATH.test("/passive-skills/")).toBe(false);
+    expect(ENGLISH_ONLY_PATH.test("/passive-skills/#diamond")).toBe(false);
+    expect(ENGLISH_ONLY_PATH.test("/tier-list/")).toBe(false);
+    expect(ENGLISH_ONLY_PATH.test("/pals/lamball/")).toBe(false);
   });
 
   it("keeps English links unchanged", () => {
