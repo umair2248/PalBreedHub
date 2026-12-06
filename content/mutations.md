@@ -48,7 +48,7 @@ Since the chance per egg is fixed, the way to get mutations sooner is simply mor
 2. **Use Extravagant Vegetable Cakes when you can.** Going from about 1% to about 3% cuts the eggs you need by roughly two thirds. Check the calculator: at 3% you need about 76 eggs for a 90% chance, at 1% about 230.
 3. **Keep cakes stocked.** A farm with no cake makes no eggs. A cake production line at your base matters more than which Pals you put in the farm.
 4. **Breed Pals you want anyway.** The parents don't change the odds, so breed pairs whose normal children are useful too. Then every egg that doesn't mutate is still worth hatching. The [breeding calculator](/) shows what any pair makes.
-5. **Speed up eggs and hatching.** The **Babysitter** passive, itself a mutation-only passive, speeds up egg production and incubation at your base by 30%, so your first mutated Pal helps you farm the next one.
+5. **Speed up eggs and hatching.** Keep every egg at the right temperature (see the [eggs guide](/eggs/)). The **Babysitter** passive, itself a mutation-only passive, speeds up egg production and incubation at your base by 30%, so your first mutated Pal helps you farm the next one.
 
 ## FAQ
 

@@ -89,10 +89,10 @@ export function loadPageContent(name: string, locale = "en"): PageContent {
 }
 
 /**
- * Pages built only in English (the mutations guide, passive guides under /passive-skills/{slug}/ and
+ * Pages built only in English (the mutations and eggs guides, passive guides under /passive-skills/{slug}/ and
  * sub tier lists under /tier-list/{slug}/). Links to them must keep the English URL in every language.
  */
-export const ENGLISH_ONLY_PATH = /^\/(mutations|passive-skills\/[^/#?]+|tier-list\/[^/#?]+)\//;
+export const ENGLISH_ONLY_PATH = /^\/(mutations|eggs|passive-skills\/[^/#?]+|tier-list\/[^/#?]+)\//;
 
 /** Points the site links in English fallback content ("/pals/") at the given language ("/de/pals/"). */
 function localizeLinks(content: PageContent, locale: Locale): PageContent {

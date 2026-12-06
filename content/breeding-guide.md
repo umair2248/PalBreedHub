@@ -104,7 +104,7 @@ The egg's look tells you about the child before it hatches. Its **type** matches
 
 Rarer Pals also take longer to hatch. A common Pal hatches quickly, while a legendary can take a long time, so start your most important eggs first.
 
-Eggs hatch at full speed only at a comfortable temperature. If the incubator says the egg is too hot or too cold, place it in a better spot or use heating or cooling structures near it. Upgraded incubators also hatch faster, so they are worth building once you breed a lot.
+Eggs hatch at full speed only at a comfortable temperature. If the incubator says the egg is too hot or too cold, place it in a better spot or use heating or cooling structures near it. Upgraded incubators also hatch faster, so they are worth building once you breed a lot. Our [eggs guide](/eggs/) lists every egg type, its incubation time and how to cool or heat an egg.
 
 Rarely, a Breeding Farm lays a **Mutated Egg** instead of the normal one. It hatches a stronger Pal that can carry passives no other Pal gets. The chance is about 1% per egg; see the [mutations guide and mutation calculator](/mutations/) for the odds and how to farm them.
 

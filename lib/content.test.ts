@@ -80,6 +80,7 @@ describe("loadPageContent links", () => {
 
   it("only treats the English-only pages as English-only", () => {
     expect(ENGLISH_ONLY_PATH.test("/mutations/")).toBe(true);
+    expect(ENGLISH_ONLY_PATH.test("/eggs/")).toBe(true);
     expect(ENGLISH_ONLY_PATH.test("/passive-skills/best-crafting-passives/")).toBe(true);
     expect(ENGLISH_ONLY_PATH.test("/tier-list/combat/")).toBe(true);
     expect(ENGLISH_ONLY_PATH.test("/passive-skills/")).toBe(false);
